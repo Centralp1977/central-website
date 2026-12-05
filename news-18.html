@@ -124,6 +124,7 @@ nav.desk{display:flex;align-items:center;gap:4px}
 .nws-gallery{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:16px;margin:32px 0 8px}
 .nws-gallery figure{margin:0;min-width:0}
 .nws-gallery img{display:block;width:100%;height:220px;border-radius:16px;object-fit:cover}
+.nws-gallery img.nws-gallery-contain{object-fit:contain;background:#fff;border:1px solid var(--gmid);padding:12px}
 .nws-gallery figcaption{font-size:12px;color:var(--sub);margin-top:8px;line-height:1.6}
 @media(max-width:640px){.nws-gallery{grid-template-columns:1fr}.nws-gallery img{height:240px}}
 
@@ -314,12 +315,10 @@ footer{background:var(--blk);color:rgba(255,255,255,.65);padding:40px 24px 0}
 
     <div class="nws-gallery">
       <figure>
-        <img src="news/2026/1204/otohadou-renewal-1.png" alt="音羽堂（OTOHADOU）ロゴマーク" loading="lazy">
-        <figcaption>ECサイト「音羽堂」ロゴマーク</figcaption>
+        <img class="nws-gallery-contain" src="news/2026/1204/otohadou-renewal-1.png" alt="音羽堂（OTOHADOU）ロゴマーク" loading="lazy">
       </figure>
       <figure>
         <img src="news/2026/1204/otohadou-renewal-2.webp" alt="開かれた本と「音羽堂」ロゴを配したリニューアルイメージバナー" loading="lazy">
-        <figcaption>リニューアルオープンイメージ</figcaption>
       </figure>
     </div>
 
