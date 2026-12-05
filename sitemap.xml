@@ -11,7 +11,7 @@
   <!-- トップ -->
   <url>
     <loc>https://www.central-p.jp/</loc>
-    <lastmod>2026-11-30</lastmod>
+    <lastmod>2026-12-04</lastmod>
   </url>
 
   <!-- 会社案内 -->
@@ -45,7 +45,11 @@
   <!-- お知らせ -->
   <url>
     <loc>https://www.central-p.jp/news</loc>
-    <lastmod>2026-11-30</lastmod>
+    <lastmod>2026-12-04</lastmod>
+  </url>
+  <url>
+    <loc>https://www.central-p.jp/news-18</loc>
+    <lastmod>2026-12-04</lastmod>
   </url>
   <url>
     <loc>https://www.central-p.jp/news-17</loc>
