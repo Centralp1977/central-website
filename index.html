@@ -426,7 +426,7 @@ section{padding:76px 24px}
 .oto-link{position:relative;display:block;border-radius:var(--radius);overflow:hidden;box-shadow:0 10px 32px rgba(14,122,196,.16);transition:transform .25s,box-shadow .25s}
 .oto-link:hover{transform:translateY(-3px);box-shadow:0 16px 40px rgba(14,122,196,.22)}
 .oto-img{display:block;width:100%;height:auto}
-.oto-cta{position:absolute;left:10%;top:62%;display:inline-flex;align-items:center;gap:7px;background:var(--blue);color:#fff;font-size:14px;font-weight:700;padding:10px 18px;border-radius:999px;white-space:nowrap;box-shadow:0 4px 14px rgba(0,0,0,.22);transition:background .2s}
+.oto-cta{position:absolute;left:22.7%;top:62%;transform:translateX(-50%);display:inline-flex;align-items:center;gap:7px;background:var(--blue);color:#fff;font-size:14px;font-weight:700;padding:10px 18px;border-radius:999px;white-space:nowrap;box-shadow:0 4px 14px rgba(0,0,0,.22);transition:background .2s}
 .oto-link:hover .oto-cta{background:var(--blue-d)}
 @media(min-width:901px){
   .news-photos{display:none}
@@ -439,6 +439,9 @@ section{padding:76px 24px}
 @media(max-width:900px){
   .news-shop{margin-top:48px}
   .oto-cta{font-size:12.5px;padding:8px 14px;gap:5px}
+}
+@media(max-width:600px){
+  .news-shop .oto-link{margin-left:-24px;margin-right:-24px;border-radius:0}
 }
 
 /* CONTACT FORM OVERLAY */
