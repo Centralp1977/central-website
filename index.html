@@ -426,6 +426,8 @@ section{padding:76px 24px}
 .oto-link{position:relative;display:block;border-radius:var(--radius);overflow:hidden;box-shadow:0 10px 32px rgba(14,122,196,.16);transition:transform .25s,box-shadow .25s}
 .oto-link:hover{transform:translateY(-3px);box-shadow:0 16px 40px rgba(14,122,196,.22)}
 .oto-img{display:block;width:100%;height:auto}
+.oto-cta{position:absolute;right:16px;bottom:16px;display:inline-flex;align-items:center;gap:7px;background:var(--blue);color:#fff;font-size:14px;font-weight:700;padding:10px 18px;border-radius:999px;white-space:nowrap;box-shadow:0 4px 14px rgba(0,0,0,.22);transition:background .2s}
+.oto-link:hover .oto-cta{background:var(--blue-d)}
 @media(min-width:901px){
   .news-photos{display:none}
   .news-left{flex:1 1 48%}
@@ -436,6 +438,7 @@ section{padding:76px 24px}
 }
 @media(max-width:900px){
   .news-shop{margin-top:48px}
+  .oto-cta{right:12px;bottom:12px;font-size:12.5px;padding:8px 14px;gap:5px}
 }
 
 /* CONTACT FORM OVERLAY */
@@ -925,6 +928,7 @@ footer{background:var(--blk);color:rgba(255,255,255,.65);padding:48px 24px 32px}
         <div class="oto-head rev"><div class="slb">ONLINE SHOP</div><h2 class="sh">ECサイト「音羽堂」</h2><p class="ss">健康や栄養、日々の暮らしに役立つ書籍をはじめ、印刷会社ならではの技術とアイデアを活かしたオリジナルグッズをお届けしていきます。</p></div>
         <a class="oto-link rev" href="https://otowado.base.shop/" target="_blank" rel="noopener">
           <img class="oto-img" src="otohadou-bnr.webp" alt="ECサイト「音羽堂 OTOHADOU」はこちら" width="2000" height="781" loading="lazy" decoding="async">
+          <span class="oto-cta">サイトはこちら<span aria-hidden="true">→</span></span>
         </a>
       </div>
     </div>
