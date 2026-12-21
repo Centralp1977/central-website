@@ -91,6 +91,8 @@ nav.desk{display:flex;align-items:center;gap:4px}
 .svc-hero-in{position:relative;z-index:1;padding:48px 48px 44px;max-width:900px;min-width:0}
 .svc-hero-in h1{font-size:clamp(28px,4vw,38px);line-height:1.3;font-weight:900;margin-bottom:16px}
 .svc-hero-in p{font-size:15px;line-height:1.75;font-weight:500;color:rgba(255,255,255,.94);margin:0;word-break:keep-all}
+.svc-hero-in p span{display:inline-block}
+@media(max-width:900px){.svc-hero-in p br.pcbr{display:none}}
 @media(max-width:640px){.svc-hero{margin:12px 12px 40px;min-height:0}.svc-hero-in{padding:32px 24px}}
 
 /* ── EXPERT INTRO + STRENGTHS ── */
@@ -171,6 +173,23 @@ nav.desk{display:flex;align-items:center;gap:4px}
 }
 @media(max-width:520px){
   .dp-types-head span{white-space:normal}
+}
+
+/* ── BCP ── */
+.dp-bcp{padding:72px 0;background:#fff}
+.dp-bcp-head{display:flex;align-items:center;gap:0;margin-bottom:28px}
+.dp-bcp-head span{background:var(--blue);color:#fff;font-size:19px;font-weight:900;padding:11px 26px;clip-path:polygon(0 0,100% 0,calc(100% - 16px) 100%,0 100%);line-height:1.5}
+.dp-bcp-head i{flex:1;height:1px;background:var(--gmid)}
+.dp-bcp-body{max-width:900px}
+.dp-bcp-body p{font-size:15px;line-height:1.95;color:var(--sub);margin:0 0 20px;word-break:keep-all}
+.dp-bcp-body p:last-child{margin-bottom:0}
+.dp-bcp-body p.dp-bcp-lead{font-size:17px;font-weight:700;color:var(--text);line-height:1.9}
+@media(max-width:900px){
+  .dp-bcp{padding:52px 0}
+  .dp-bcp-head span{font-size:16px;padding:10px 18px}
+}
+@media(max-width:520px){
+  .dp-bcp-head span{white-space:normal}
 }
 
 .si{max-width:1120px;margin:0 auto}
@@ -313,7 +332,7 @@ footer{background:var(--blk);color:rgba(255,255,255,.65);padding:40px 24px 0}
   <div class="svc-hero-fade"></div>
   <div class="svc-hero-in">
     <h1>様々な伝票に<br>対応可能</h1>
-    <p>50年の老舗印刷会社として、確かな技術と経験で、貴社の伝票を支えます。</p>
+    <p><span>申込書、各種業務帳票など、</span><span>これまで使い慣れた</span><span>帳票の仕様を大切にしながら、</span><br class="pcbr"><span>データ作成から印刷、</span><span>ミシン加工、ナンバリング、</span><span>製本まで一貫して対応いたします。</span></p>
   </div>
 </div>
 
@@ -394,6 +413,17 @@ footer{background:var(--blk);color:rgba(255,255,255,.65);padding:40px 24px 0}
       <p class="dp-proc-note">※ミシン幅の調整も可能ですので、ご相談ください。</p>
     </div>
     <p class="dp-feat-note">製本のみの対応も可能です。</p>
+  </div>
+</div></section>
+
+<!-- BCP -->
+<section class="dp-bcp"><div class="dp">
+  <div class="dp-bcp-head"><span>デジタル時代だからこそ、紙の備えを。BCP対策を支える帳票印刷</span><i></i></div>
+  <div class="dp-bcp-body">
+    <p>Web帳票や電子帳票の普及により、企業の業務効率化が進んでいます。しかし、サイバー攻撃やシステム障害、通信トラブルなどが発生した場合、デジタル環境に依存した業務が停止する可能性もあります。</p>
+    <p>そのようなリスクに備え、BCP（事業継続計画）の観点から、紙の帳票をバックアップとして確保しておくことが重要です。</p>
+    <p>日常的に使用する伝票や申込書、記録用紙などを紙でも準備しておくことで、システムが利用できない状況でも、必要な業務を継続するための備えになります。</p>
+    <p class="dp-bcp-lead">企業のリスク管理と事業継続を、長年培ってきた印刷技術で支えます。</p>
   </div>
 </div></section>
 
